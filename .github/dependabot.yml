@@ -2,26 +2,19 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
-    schedule:
-      interval: weekly
-      day: monday
-      time: "07:00"
-      timezone: Europe/Zurich
-    cooldown:
-      default-days: 7
+    schedule: { interval: weekly, day: monday, time: "07:30", timezone: Europe/Zurich }
+    cooldown: { default-days: 7 }
     open-pull-requests-limit: 5
     groups:
-      routine-updates:
-        applies-to: version-updates
-        patterns: ["*"]
-        update-types: [patch, minor]
-      security-patches:
+      security:
         applies-to: security-updates
-        patterns: ["*"]
-        update-types: [patch]
+        update-types: [patch, minor]
+      routine:
+        applies-to: version-updates
+        update-types: [patch, minor]
   - package-ecosystem: github-actions
     directory: /
-    schedule:
-      interval: weekly
-      day: monday
-    open-pull-requests-limit: 5
+    schedule: { interval: weekly, day: monday, time: "07:30", timezone: Europe/Zurich }
+    cooldown: { default-days: 7 }
+    groups:
+      actions: { patterns: ["*"] }

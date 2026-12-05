@@ -1,7 +1,6 @@
 # Cerna site
 
-Dependency audit, remaining risks and automated monitoring:
-[`docs/SECURITY.md`](docs/SECURITY.md).
+Dependency updates follow `agent-setup/skills/env-guardian/references/dependency-security.md`.
 
 ## What this is
 

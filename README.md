@@ -13,7 +13,7 @@ analytics use the same origin. The Worker calls Brevo server-side when enabled.
 
 ## Local development
 
-Use the existing dependencies (Node >=22.22; tests require `node:sqlite`).
+Use Node 24, as specified in `.nvmrc`. Tests use `node:sqlite`.
 
 ```sh
 npm run db:migrate:local

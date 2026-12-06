@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.1",
   "engines": {
-    "node": ">=24.22.3 <25"
+    "node": ">=24 <25"
   },
   "scripts": {
     "dev": "astro dev",
@@ -34,8 +34,5 @@
     "typescript": "^7.0.2",
     "vitest": "^5.0.5",
     "wrangler": "^4.153.0"
-  },
-  "volta": {
-    "node": "24.22.3"
   }
 }
